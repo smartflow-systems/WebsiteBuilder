@@ -10,7 +10,7 @@
 
 **SPECIFICATION COMPLETE - READY FOR DEVELOPMENT** ✅
 
-This repository contains a complete specification and architecture for a production-ready website builder platform. All technical decisions, business models, and implementation plans are documented and ready for development.
+This repository contains a complete specification and architecture for a website builder platform, currently at proof-of-concept stage. All technical decisions, business models, and implementation plans are documented and ready for development.
 
 See **[WEBSITEBUILDER_COMPLETE.md](./WEBSITEBUILDER_COMPLETE.md)** for the full implementation guide.
 
